@@ -520,7 +520,7 @@ footer{
 }
 
 .Footerheading{
-	/background: linear-gradient(135deg, rgb(253, 160, 68), rgb(7, 174, 93));
+	background: linear-gradient(135deg, rgb(253, 160, 68), rgb(7, 174, 93));
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 	background-clip: text;
